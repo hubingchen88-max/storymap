@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+中国历史地图 StoryMap
+</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link rel="stylesheet" 
+href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- 左侧故事 -->
+
+<div class="story">
+
+</div>
+
+
+
+<!-- 右侧地图 -->
+
+
+<div id="map">
+
+</div>
+
+
+
+</div>
+
+<!-- 添加地点 -->
+
+<div id="add-place">
+
+<h2>
+添加新地点
+</h2>
+
+
+<input id="placeName" placeholder="地点名称">
+
+
+<input id="placeLatitude" placeholder="纬度">
+
+
+<input id="placeLongitude" placeholder="经度">
+
+
+<textarea id="placeDescription"
+placeholder="地点介绍">
+</textarea>
+
+
+<button onclick="addPlace()">
+提交地点
+</button>
+
+
+</div>
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<script src="main.js"></script>
+
+
+
+</body>
+
+
+</html>
